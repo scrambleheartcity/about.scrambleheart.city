@@ -18,7 +18,7 @@ function performRedirect() {
 }
 
 function PlaytestDates() {
-  return <b>Friday December 18 to Sunday December 20</b>;
+  return <b>Friday January 15 to Sunday January 17</b>;
 }
 
 function PlaytestInfoActive() {
